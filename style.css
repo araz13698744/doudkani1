@@ -1,0 +1,29 @@
+body{
+    background-color: rgb(36, 0, 0);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.araz{
+    display: flex;
+    justify-content: center;
+}
+
+img{
+    width: 200px;
+}
+
+.araz2{
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.araz2{
+    color: aliceblue;
+
+}
+
+.araz3 {
+    color: aliceblue;
+}
